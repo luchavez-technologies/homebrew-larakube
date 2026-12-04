@@ -1,17 +1,21 @@
 class Larakube < Formula
   desc "Kubernetes for Laravel — from development to deployment"
   homepage "https://larakube.luchtech.dev"
-  version "0.34.0"
+  version "0.35.0"
   license "MIT"
+
+  # Every cluster command shells out to a bare `kubectl` on PATH, so it is a
+  # hard runtime dependency, not a suggestion.
+  depends_on "kubernetes-cli"
 
   on_macos do
     on_arm do
       url "https://github.com/luchavez-technologies/larakube-cli/releases/download/v#{version}/larakube-mac-arm"
-      sha256 "bf88a4cefea538be484cccc7d581b1b207b8479e2f293b33a3fca3151daed470"
+      sha256 "94cd2fad2e1f46f5129850b7070648f7cbf3c58b87f4da8cb88bdc95c6fd5c7b"
     end
     on_intel do
       url "https://github.com/luchavez-technologies/larakube-cli/releases/download/v#{version}/larakube-mac-x64"
-      sha256 "0060ff45a9c4e72c30c16cdcbb5a9cfcc19b95827bcdff074393764160f0c2ed"
+      sha256 "63aa20b34efa392b99381779641922d72af8361f2639472eaa08c0e9387bc217"
     end
   end
 
