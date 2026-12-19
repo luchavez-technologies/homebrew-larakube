@@ -1,7 +1,7 @@
 class LarakubeCanary < Formula
   desc "Kubernetes for Laravel — bleeding-edge builds from the tip of develop (unstable)"
   homepage "https://larakube.luchtech.dev"
-  version "canary-551c3cc"
+  version "canary-3396a8b"
   license "MIT"
 
   # Every cluster command shells out to a bare `kubectl` on PATH, so it is a
