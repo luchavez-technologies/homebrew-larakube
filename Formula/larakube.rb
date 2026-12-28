@@ -1,7 +1,7 @@
 class Larakube < Formula
   desc "Kubernetes for Laravel — from development to deployment"
   homepage "https://larakube.luchtech.dev"
-  version "0.66.0"
+  version "0.67.0"
   license "MIT"
 
   # Every cluster command shells out to a bare `kubectl` on PATH, so it is a
@@ -11,11 +11,11 @@ class Larakube < Formula
   on_macos do
     on_arm do
       url "https://github.com/luchavez-technologies/larakube-cli/releases/download/v#{version}/larakube-mac-arm"
-      sha256 "259ce3af66896300578d81ba227f2dac0dfd11d6c550417d5ec7a97bf00d1f8f"
+      sha256 "ea9a68692bbcc1656a01477ee699d392ea363d9040907e288fc185649c75ce51"
     end
     on_intel do
       url "https://github.com/luchavez-technologies/larakube-cli/releases/download/v#{version}/larakube-mac-x64"
-      sha256 "79fc7f29b4611ba189d3921510a3695deaebdbba8db3e013d312016e05788d36"
+      sha256 "99eaf897e997e1e2a17d2062a71ba606f9717bc2d48c94dfb289ef86802fa7d1"
     end
   end
 
